@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+.venv/
+
+# Temporary Files
+temp/
+logs/
+
+# Output
+output/
+reports/
+
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db
+Desktop.ini
